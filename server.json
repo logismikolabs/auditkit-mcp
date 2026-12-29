@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.logismikolabs/auditkit-mcp",
   "title": "auditkit-mcp",
-  "description": "Web project audits over MCP: HTTP security headers and cookies, design tokens and contrast pairs, and translation catalogs.",
+  "description": "Web audits over MCP: security headers and cookies, design tokens, and translation catalogs.",
   "repository": {
     "url": "https://github.com/logismikolabs/auditkit-mcp",
     "source": "github"
